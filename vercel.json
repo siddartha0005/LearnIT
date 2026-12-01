@@ -1,0 +1,6 @@
+{
+  "name": "learnit-lms",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite"
+}
